@@ -11,28 +11,7 @@
   <tr><td>5</td><td>Лабораторная работа №5. Тема: Адаптивный дизайн и UX-аудит</td><td><a href="https://github.com/PolinaShavrina/-web--/blob/main/lab_works/lr5.md">открыть</a></td></tr>
   <tr><td>6</td><td>Лабораторная работа №6. Поисковая оптимизация (SEO)</td><td><a href="https://github.com/PolinaShavrina/-web--/blob/main/lab_works/ЛБ.6.pdf">открыть</a></td></tr>
   <tr><td>7</td><td>Лабораторная работа: Настройка Apache + PHP-FPM в VirtualBox</td><td><a href="https://github.com/PolinaShavrina/-web--/blob/main/lab_works/%D0%BE%D1%82%D1%87%D1%91%D1%82%20%D0%BB%D0%B0%D0%B1%D0%B0.pdf">открыть</a></td></tr>
-  <tr><td>8</td><td>MVC</td><td><a href="https://github.com/PolinaShavrina/-web--/blob/main/lab_works/Отчёт%20по%20практическим%20работам%20№%202.1–2.4.pdf">открыть</a></td></tr>
-  <tr><td>9</td><td>Аналитика</td><td><a href="https://github.com/PolinaShavrina/-web--/blob/main/lab_works/Лабораторная%20работа_6.pdf">открыть</a></td></tr>
 </table>
-
-<h2>Практические работы</h2>
-<table border="1" cellpadding="6" cellspacing="0">
-  <tr><th>№</th><th>Работа</th><th>Ссылка</th></tr>
-  <tr><td>1</td><td>Первая практическая работа — Пользовательские запросы в веб-приложении</td><td><a href="https://github.com/PolinaShavrina/-web--/blob/main/%D0%9F%D1%80%D0%B0%D0%BA%D1%82%D0%B8%D1%87%D0%B5%D1%81%D0%BA%D0%B0%D1%8F_%D1%80%D0%B0%D0%B1%D0%BE%D1%82%D0%B0_%E2%84%961.pdf">открыть</a></td></tr>
-  <tr><td>3</td><td>Практическая работа №3 — Оптимизация изображений</td><td><a href="https://github.com/PolinaShavrina/-web--/blob/main/Практическая%20работа_3.md">открыть</a></td></tr>
-  <tr><td>4</td><td>Практическая работа №4 — адаптив</td><td><a href="https://github.com/PolinaShavrina/-web--/blob/main/pr_works/практическая%20работа%20№%204.md">открыть</a></td></tr>
-  <tr><td>5</td><td>Практическая работа №5 — сниппеты, seo-теги, семантическая разметка</td><td><a href="https://github.com/PolinaShavrina/-web--/blob/main/pr_works/практическая%20работа_5.md">открыть</a></td></tr>
-  <tr><td>6</td><td>Практическая работа №6 – Short polling</td><td><a href="https://github.com/PolinaShavrina/-web--/blob/main/pr_works/практическая%20работа%20№6.md">открыть</a></td></tr>
-  <tr><td>7</td><td>Практическая работа №7 – long polling</td><td><a href="https://github.com/PolinaShavrina/-web--/blob/main/pr_works/пр%20№7.md">открыть</a></td></tr>
-   <tr><td>8</td><td>Практическая работа №8 – sse</td><td><a href="https://github.com/PolinaShavrina/-web--/blob/main/pr_works/пр%20№8.md">открыть</a></td></tr>
-  <tr><td>9</td><td>Практическая работа №9 – websocket</td><td><a href="https://github.com/PolinaShavrina/-web--/blob/main/pr_works/pr%209.md">открыть</a></td></tr>
-  <tr><td>13</td><td>Практическая работа №12 – редиректы</td><td><a href="https://github.com/PolinaShavrina/-web--/blob/main/pr_works/redirect.zip">открыть</a></td></tr>
-  <tr><td>13</td><td>Практическая работа №13 – HTTPS</td><td><a href="https://github.com/PolinaShavrina/-web--/blob/main/pr_works/%D0%9F%D1%80%D0%B0%D0%BA%D1%82%D0%B8%D1%87%D0%B5%D1%81%D0%BA%D0%B0%D1%8F%20%D1%80%D0%B0%D0%B1%D0%BE%D1%82%D0%B0.docx">открыть</a></td></tr>
-  <tr><td>14</td><td>Практическая работа №14 – Конверсия</td><td><a href="https://github.com/PolinaShavrina/-web--/blob/main/pr_works/пр_14.pdf">открыть</a></td></tr>
-  <tr><td>15</td><td>Практическая работа №15 – Практическая работа №15. SEO-аудит и валидация своего сайта</td><td><a href="https://github.com/PolinaShavrina/-web--/blob/main/pr_works/Практическая%20работа_15.pdf">открыть</a></td></tr>
-  <tr><td>15</td><td>Практическая работа №16 – Анкоры</td><td><a href="https://github.com/PolinaShavrina/-web--/blob/main/pr_works/анкоры.pdf">открыть</a></td></tr>
-</table>
-
 
 <h2>Домашние работы</h2>
 <table border="1" cellpadding="6" cellspacing="0">
