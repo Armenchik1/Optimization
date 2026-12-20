@@ -13,23 +13,6 @@
   <tr><td>7</td><td>Лабораторная работа: Настройка Apache + PHP-FPM в VirtualBox</td><td><a href="https://github.com/PolinaShavrina/-web--/blob/main/lab_works/%D0%BE%D1%82%D1%87%D1%91%D1%82%20%D0%BB%D0%B0%D0%B1%D0%B0.pdf">открыть</a></td></tr>
 </table>
 
-<h2>Домашние работы</h2>
-<table border="1" cellpadding="6" cellspacing="0">
-  <tr><th>№</th><th>Работа</th><th>Ссылка</th></tr>
-  <tr><td>1</td><td>Первое домашнее задание — Анализ сайтов</td><td><a href="https://github.com/PolinaShavrina/-web--/blob/main/%D0%90%D0%BD%D0%B0%D0%BB%D0%B8%D0%B7%20%D1%81%D0%B0%D0%B9%D1%82%D0%BE%D0%B2.pdf">открыть</a></td></tr>
-  <tr><td>2</td><td>Второе домашнее задание — MVC</td><td><a href="https://github.com/PolinaShavrina/-web--/blob/main/Отчёт%20по%20проекту%20ювелирного%20магазина.pdf">открыть</a></td></tr>
-  <tr><td>3</td><td>Третье задание — ГОСТы</td><td><a href="https://github.com/PolinaShavrina/-web--/blob/main/госты.md">открыть</a></td></tr>
-  <tr><td>4</td><td>Четвёртое домашнее задание — Анализ по запросам</td><td><a href="https://github.com/PolinaShavrina/-web--/blob/main/Книга2%20(1).pdf">открыть</a></td></tr>
-  <tr><td>5</td><td>Пятое домашнее задание — Robots.txt сайта https://push-dryg.ru</td><td><a href="https://github.com/PolinaShavrina/-web--/blob/main/robots.txt">открыть</a></td></tr>
-</table>
-
-<h2>Доклады</h2>
-<table border="1" cellpadding="6" cellspacing="0">
-  <tr><th>№</th><th>Доклад</th><th>Ссылка</th></tr>
-  <tr><td>1</td><td>Доклад «Жизненный цикл HTTP-запроса и паттерны разработки»</td><td><a href="https://github.com/PolinaShavrina/-web--/blob/main/Доклад.pdf">открыть</a></td></tr>
-  <tr><td>2</td><td>Nginx и Apache</td><td><a href="https://github.com/PolinaShavrina/-web--/blob/main/доклады/Nginx%20и%20Apache.docx">открыть</a></td></tr>
-</table>
-
 <h2>Конспекты</h2>
 <table border="1" cellpadding="6" cellspacing="0">
   <tr><th>№</th><th>Конспект</th><th>Ссылка</th></tr>
