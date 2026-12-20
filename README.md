@@ -13,25 +13,6 @@
   <tr><td>7</td><td>Лабораторная работа №7</td><td><a href="https://github.com/Armenchik1/Optimization/blob/main/%D0%9B%D0%B0%D0%B1%D1%8B/%D0%9B%D0%B0%D0%B1%D0%B0%207.pdf">открыть</a></td></tr>
 </table>
 
-<h2>Конспекты</h2>
-<table border="1" cellpadding="6" cellspacing="0">
-  <tr><th>№</th><th>Конспект</th><th>Ссылка</th></tr>
-  <tr><td>1</td><td>Основы разработки веб-приложений</td><td><a href="https://github.com/PolinaShavrina/-web--/blob/main/Основы%20разработки%20веб-приложений.md">открыть</a></td></tr>
-  <tr><td>2</td><td>Аналитика</td><td><a href="https://github.com/PolinaShavrina/-web--/blob/main/Вторая%20пара.md">открыть</a></td></tr>
-  <tr><td>3</td><td>Оптимизация</td><td><a href="https://github.com/PolinaShavrina/-web--/blob/main/Третья%20пара.md">открыть</a></td></tr>
-  <tr><td>4</td><td>Юзабилити</td><td><a href="https://github.com/PolinaShavrina/-web--/blob/main/Юзабилити.md">открыть</a></td></tr>
-  <tr><td>5</td><td>Проведение общего аудита сайта. HTTP-протокол и json</td><td><a href="https://github.com/PolinaShavrina/-web--/blob/main/Проведение%20общего%20аудита%20сайта.%20HTTP-протокол%20и%20json.md">открыть</a></td></tr>
-  <tr><td>6</td><td>Способы ускорения сайтов</td><td><a href="https://github.com/PolinaShavrina/-web--/blob/main/Способы%20ускорения%20сайтов.md">открыть</a></td></tr>
-  <tr><td>7</td><td>Внутренняя оптимизация</td><td><a href="https://github.com/PolinaShavrina/-web--/blob/main/Внутренняя%20оптимизация.md">открыть</a></td></tr>
-  <tr><td>8</td><td>Архитектура и шаблон</td><td><a href="https://github.com/PolinaShavrina/-web--/blob/main/Архитектура%20и%20шаблон.md">открыть</a></td></tr>
-  <tr><td>9</td><td>Улучшение внутренней структуры сайта</td><td><a href="https://github.com/PolinaShavrina/-web--/blob/main/Улучшение%20внутренней%20структуры%20ресурса.md">открыть</a></td></tr>
-  <tr><td>10</td><td>Оптимизация изображений</td><td><a href="https://github.com/PolinaShavrina/-web--/blob/main/Оптимизация%20изображений.md">открыть</a></td></tr>
-  <tr><td>11</td><td>Типы адаптивных макетов</td><td><a href="https://github.com/PolinaShavrina/-web--/blob/main/Типы%20адаптивных%20макетов.md">открыть</a></td></tr>
-  <tr><td>12</td><td>Правила семантической вёрстки</td><td><a href="https://github.com/PolinaShavrina/-web--/blob/main/Правила%20семантической%20вёрстки.md">открыть</a></td></tr>
-  <tr><td>13</td><td>DOM</td><td><a href="https://github.com/PolinaShavrina/-web--/blob/main/DOM.md">открыть</a></td></tr>
-  <tr><td>14</td><td>Асинхронный веб</td><td><a href="https://github.com/PolinaShavrina/-web--/blob/main/Асинхронный%20веб.md">открыть</a></td></tr>
-</table>
-
 <h2>Учебная практика</h2>
 <table border="1" cellpadding="6" cellspacing="0">
   <tr><th>№</th><th>Работа</th><th>Ссылка</th></tr>
