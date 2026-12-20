@@ -4,13 +4,13 @@
 <h2>Лабораторные работы</h2>
 <table border="1" cellpadding="6" cellspacing="0">
   <tr><th>№</th><th>Работа</th><th>Ссылка</th></tr>
-  <tr><td>1</td><td>Лабораторная работа №1 «Проведение общего аудита сайта: CEO, юзабилити, тексты»</td><td><a href="https://github.com/Armenchik1/Optimization/blob/main/%D0%9B%D0%B0%D0%B1%D1%8B/%D0%9B%D0%B0%D0%B1%D0%B0%201.pdf">открыть</a></td></tr>
-  <tr><td>2</td><td>Лабораторная работа №2 — «ТЕХНИЧЕСКАЯ ОПТИМИЗАЦИЯ, ДОПОЛНИТЕЛЬНЫЕ НАСТРОЙКИ»</td><td><a href="https://github.com/Armenchik1/Optimization/blob/main/%D0%9B%D0%B0%D0%B1%D1%8B/%D0%9B%D0%B0%D0%B1%D0%B0%202.pdf">открыть</a></td></tr>
-  <tr><td>3</td><td>Лабораторная работа №3 — Sitemap</td><td><a href="https://github.com/Armenchik1/Optimization/blob/main/%D0%9B%D0%B0%D0%B1%D1%8B/%D0%9B%D0%B0%D0%B1%D0%B0%203.pdf">открыть</a></td></tr>
+  <tr><td>1</td><td>Лабораторная работа №1</td><td><a href="https://github.com/Armenchik1/Optimization/blob/main/%D0%9B%D0%B0%D0%B1%D1%8B/%D0%9B%D0%B0%D0%B1%D0%B0%201.pdf">открыть</a></td></tr>
+  <tr><td>2</td><td>Лабораторная работа №2</td><td><a href="https://github.com/Armenchik1/Optimization/blob/main/%D0%9B%D0%B0%D0%B1%D1%8B/%D0%9B%D0%B0%D0%B1%D0%B0%202.pdf">открыть</a></td></tr>
+  <tr><td>3</td><td>Лабораторная работа №3</td><td><a href="https://github.com/Armenchik1/Optimization/blob/main/%D0%9B%D0%B0%D0%B1%D1%8B/%D0%9B%D0%B0%D0%B1%D0%B0%203.pdf">открыть</a></td></tr>
   <tr><td>4</td><td>Лабораторная работа №4</td><td><a href="https://github.com/Armenchik1/Optimization/blob/main/%D0%9B%D0%B0%D0%B1%D1%8B/%D0%9B%D0%B0%D0%B1%D0%B0%204.pdf">открыть</a></td></tr>
-  <tr><td>5</td><td>Лабораторная работа №5. Тема: Адаптивный дизайн и UX-аудит</td><td><a href="https://github.com/Armenchik1/Optimization/blob/main/%D0%9B%D0%B0%D0%B1%D1%8B/%D0%9B%D0%B0%D0%B1%D0%B0%205.pdf">открыть</a></td></tr>
-  <tr><td>6</td><td>Лабораторная работа №6. Поисковая оптимизация (SEO)</td><td><a href="https://github.com/Armenchik1/Optimization/blob/main/%D0%9B%D0%B0%D0%B1%D1%8B/%D0%9B%D0%B0%D0%B1%D0%B0%206.pdf">открыть</a></td></tr>
-  <tr><td>7</td><td>Лабораторная работа №7: Настройка Apache + PHP-FPM в VirtualBox</td><td><a href="https://github.com/Armenchik1/Optimization/blob/main/%D0%9B%D0%B0%D0%B1%D1%8B/%D0%9B%D0%B0%D0%B1%D0%B0%207.pdf">открыть</a></td></tr>
+  <tr><td>5</td><td>Лабораторная работа №5</td><td><a href="https://github.com/Armenchik1/Optimization/blob/main/%D0%9B%D0%B0%D0%B1%D1%8B/%D0%9B%D0%B0%D0%B1%D0%B0%205.pdf">открыть</a></td></tr>
+  <tr><td>6</td><td>Лабораторная работа №6</td><td><a href="https://github.com/Armenchik1/Optimization/blob/main/%D0%9B%D0%B0%D0%B1%D1%8B/%D0%9B%D0%B0%D0%B1%D0%B0%206.pdf">открыть</a></td></tr>
+  <tr><td>7</td><td>Лабораторная работа №7</td><td><a href="https://github.com/Armenchik1/Optimization/blob/main/%D0%9B%D0%B0%D0%B1%D1%8B/%D0%9B%D0%B0%D0%B1%D0%B0%207.pdf">открыть</a></td></tr>
 </table>
 
 <h2>Конспекты</h2>
