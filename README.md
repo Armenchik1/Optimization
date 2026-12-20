@@ -35,7 +35,7 @@
 <h2>Учебная практика</h2>
 <table border="1" cellpadding="6" cellspacing="0">
   <tr><th>№</th><th>Работа</th><th>Ссылка</th></tr>
-  <tr><td>1</td><td>Практическая работа 1. Аудит доступности сайта (PDF)</td><td><a href="https://github.com/Armenchik1/Optimization/blob/main/%D0%A3%D0%9F%2009-02/%D0%9F%D0%A01%20%D0%A5%D0%B0%D1%87%D0%B0%D1%82%D1%80%D1%8F%D0%BD%20%D0%90.%D0%90..pdf">открыть</a></td></tr>
+  <tr><td>1</td><td>Практическая работа 1. Аудит доступности сайта</td><td><a href="https://github.com/Armenchik1/Optimization/blob/main/%D0%A3%D0%9F%2009-02/%D0%9F%D0%A01%20%D0%A5%D0%B0%D1%87%D0%B0%D1%82%D1%80%D1%8F%D0%BD%20%D0%90.%D0%90..pdf">открыть</a></td></tr>
   <tr><td>2</td><td>Практическая работа 2. Стратегия контекстной рекламы</td><td><a href="https://github.com/Armenchik1/Optimization/blob/main/%D0%A3%D0%9F%2009-02/%D0%9F%D0%A02%20%D0%A5%D0%B0%D1%87%D0%B0%D1%82%D1%80%D1%8F%D0%BD%20%D0%90.%D0%90..pdf">открыть</a></td></tr>
   <tr><td>3</td><td>Практическая работа 3. Создание и реализация стратегии контент-маркетинга, написание SEO-оптимизированного контента.</td><td><a href="https://github.com/Armenchik1/Optimization/blob/main/%D0%A3%D0%9F%2009-02/%D0%9F%D0%A03%20%D0%A5%D0%B0%D1%87%D0%B0%D1%82%D1%80%D1%8F%D0%BD%20%D0%90.%D0%90..pdf">открыть</a></td></tr>
   <tr><td>4</td><td>Тема 4: Социальный медиа маркетинг: разработка и реализация стратегии продвижения в социальных сетях.</td><td><a href="https://github.com/Armenchik1/Optimization/blob/main/%D0%A3%D0%9F%2009-02/%D0%9F%D0%A04%20%D0%A5%D0%B0%D1%87%D0%B0%D1%82%D1%80%D1%8F%D0%BD%20%D0%90.%D0%90..pdf">открыть</a></td></tr>
